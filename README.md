@@ -70,3 +70,6 @@ Do not include passwords, cookies, access tokens, private download links, or per
 ## About this repository
 
 This repository distributes AlwyIDM releases, screenshots, and documentation. See [releases](https://github.com/hishamalwy/AlwyIDM-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
+
+
+Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.

@@ -33,4 +33,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions can be opened as an issue at https://github.com/hishamalwy/AlwyIDM-Releases/issues
+Questions can be opened as an issue at https://github.com/alwyapps/AlwyIDM-Releases/issues

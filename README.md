@@ -2,7 +2,7 @@
 
 A Windows download manager with pause and resume, browser integration, and torrent support. English and Arabic interfaces are available.
 
-**[Download the latest Windows release](https://github.com/hishamalwy/AlwyIDM-Releases/releases/latest)** · [Browser extension](https://chromewebstore.google.com/detail/dbhagodffkcnbhalidkgnanifhbpakkk?utm_source=github&utm_medium=readme&utm_campaign=alwyidm_organic) · [Report a problem](https://github.com/hishamalwy/AlwyIDM-Releases/issues)
+**[Download the latest Windows release](https://github.com/alwyapps/AlwyIDM-Releases/releases/latest)** · [Browser extension](https://chromewebstore.google.com/detail/dbhagodffkcnbhalidkgnanifhbpakkk?utm_source=github&utm_medium=readme&utm_campaign=alwyidm_organic) · [Report a problem](https://github.com/alwyapps/AlwyIDM-Releases/issues)
 
 **Requirements:** Windows 10 version 2004 or later, or Windows 11, 64-bit.
 
@@ -12,8 +12,8 @@ A Windows download manager with pause and resume, browser integration, and torre
 
 ## Start here
 
-1. Open the [latest release](https://github.com/hishamalwy/AlwyIDM-Releases/releases/latest).
-2. Choose the installer, `AlwyIDM-<version>-Setup.exe`, or the portable archive, `AlwyIDM-<version>-win-x64.zip`.
+1. Open the [latest release](https://github.com/alwyapps/AlwyIDM-Releases/releases/latest).
+2. Choose the installer, `AlwyIDM- -Setup.exe`, or the portable archive, `AlwyIDM- -win-x64.zip`.
 3. If using the portable archive, extract it before opening `AlwyIDM.exe`. If using the installer, review any Windows security warning before deciding whether to run it.
 4. Add a download link in the app. For browser capture, see [Browser extension](#browser-extension).
 
@@ -57,7 +57,7 @@ Paste a magnet link into **New download**, or use **Open a .torrent file**. Torr
 
 ## Help test AlwyIDM
 
-If you try it, report what worked and what failed in [Issues](https://github.com/hishamalwy/AlwyIDM-Releases/issues). Useful details:
+If you try it, report what worked and what failed in [Issues](https://github.com/alwyapps/AlwyIDM-Releases/issues). Useful details:
 
 - App version and Windows version.
 - What you tried, what you expected, and what happened.
@@ -69,7 +69,6 @@ Do not include passwords, cookies, access tokens, private download links, or per
 
 ## About this repository
 
-This repository distributes AlwyIDM releases, screenshots, and documentation. See [releases](https://github.com/hishamalwy/AlwyIDM-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
-
+This repository distributes AlwyIDM releases, screenshots, and documentation. See [releases](https://github.com/alwyapps/AlwyIDM-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
 
 Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.

@@ -69,6 +69,8 @@ Do not include passwords, cookies, access tokens, private download links, or per
 
 ## About this repository
 
+If AlwyIDM is useful to you, star this repository and open an issue when something goes wrong. A star helps other people find it, and an issue with your Windows version is the fastest way to get a problem looked at.
+
 This repository distributes AlwyIDM releases, screenshots, and documentation. See [releases](https://github.com/alwyapps/AlwyIDM-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
 
 Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.
